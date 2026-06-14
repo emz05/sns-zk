@@ -1,0 +1,7 @@
+# build artifacts
+*.o
+# generated protocol buffer files
+*.pb.cc
+*.pb.h
+
+.DS_Store
